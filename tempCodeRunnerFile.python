@@ -1,0 +1,7 @@
+
+#Vanya and Fence
+
+num, f_height = int(input().split(" "))
+
+print(num)
+print(f_height)
